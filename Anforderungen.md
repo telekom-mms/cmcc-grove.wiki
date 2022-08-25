@@ -10,12 +10,12 @@
     * Slash anfügen oder wegnehmen
     * ID/letztes Segment entfernen
 * Studio-Interface 
-  * CSV-Export
+  * CSV-Export & Import (für Buderus wichtig)
   * Einträge bearbeiten, inkl. bestehende Änderungen an allen Fällen)
   * Einträge manuell anlegen
   * Unterschiedliche Codes: 301, 302, 410
   * Filtern nach Dokumenttyp (CMChannel, COMArticle, COMArticleBlog, COMArticleEvent, COMArticleMedia,  COMArticleNews, CMDownload, COMArticleGlossary,  COMArticleFAQ)
-    * Positiv- bzw. Negativliste der Dokumenttypen (z. B. Artikel ja, Bilder nein)
+    * Positivliste der Dokumenttypen (z. B. Artikel ja, Bilder nein) -> als Sprint-Boot Property oder vergleichbar (konfigurierbar)
   * Filtern nach Site
   * Flag aktiviert zum vorübergehenden Ausschalten
   * Redaktionelle Notiz
@@ -26,8 +26,11 @@
   * Änderung des Segments einer übergeordneten Seite generiert einen Eintrag
   * Verschieben zwischen Ordnern
   * Depublikation und Löschen des Dokuments -> Einträge im LegacyUrlTool bleiben erhalten
-* Link-Service nur für ausgewählte Clients
+* Link-Service nur für ausgewählte Clients (Zugriffsschutz auf Link Service)
 
+# Anforderungen bis 01.11.2022 (projektspezifisch)
+* XML-Sitemaps
+* Zugriffsschutz von Seiten beachten
 
 # Anforderungen bis xx.10.2022 (projektspezifisch)
 * Redirect bei 404 auf gültige Contentseite 
@@ -36,7 +39,6 @@
     * Webcode/Kurz-URL als weitere URL (Barmer)
 * Studio-Interface 
   * Suche ohne Beschränkungen in der Anzahl der Einträge
-  * CSV-Import
   * Gelöschte Einträge als CSV-Download
   * Unterschiedliche Rechte: Nur lesen, bearbeiten
   * Webcode/Kurz-URL (Barmer)
@@ -46,7 +48,7 @@
   * Angelegt durch/wann, geändert durch/wann (ggf. nur für Admins sichtbar, DSGVO)
 * Einträge aufräumen 
   * Ziel-ID ist ungültig/depubliziert/im Papierkorb
-  * Report (LegacyURL-Checker) als Ablage  im Dashboard
+  * Report (LegacyURL-Checker) als Ablage im Dashboard
   * Letzter Zugriff älter als X
-* XML-Sitemaps
-* Zugriffsschutz von Seiten beachten
+* Repository Listener
+  * Contextfinder berücksichtigen
