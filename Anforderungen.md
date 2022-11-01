@@ -4,7 +4,8 @@
   * Übersicht
 * MongoDB
 
-# Anforderungen bis 26.09.2022 - Grove Release 1.0
+# Anforderungen bis 26.09.2022
+(Grove Release 1.0)
 * Redirect bei 404 auf gültige Contentseite 
   * Wenn kein gültiger Eintrag vorhanden, dann: 
     * Slash anfügen oder wegnehmen
@@ -28,11 +29,13 @@
   * Depublikation und Löschen des Dokuments -> Einträge im LegacyUrlTool bleiben erhalten
 * Link-Service nur für ausgewählte Clients (Zugriffsschutz auf Link Service)
 
-# Anforderungen bis 01.11.2022 (projektspezifisch) - Grove Release 1.1
+# Anforderungen bis 01.11.2022 (projektspezifisch)
+(Grove Release 1.1)
 * XML-Sitemaps
 * Zugriffsschutz von Seiten beachten
 
-# Anforderungen bis xx.11.2022 (projektspezifisch) - Grove Release 1.2
+# Anforderungen bis xx.11.2022 (projektspezifisch)
+(Grove Release 1.2)
 * Redirect bei 404 auf gültige Contentseite 
   * Wenn kein gültiger Eintrag vorhanden, dann: 
     * Weiterleitung auf Suchseite mit vorausgefülltem Suchschlitz auf Basis von altem Titel
