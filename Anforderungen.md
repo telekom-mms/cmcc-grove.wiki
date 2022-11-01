@@ -41,17 +41,17 @@
     * Weiterleitung auf Suchseite mit vorausgefülltem Suchschlitz auf Basis von altem Titel
     * Webcode/Kurz-URL als weitere URL (Barmer)
 * Studio-Interface 
-  * Suche ohne Beschränkungen in der Anzahl der Einträge
-  * Gelöschte Einträge als CSV-Download
-  * Unterschiedliche Rechte: Nur lesen, bearbeiten
-  * Webcode/Kurz-URL (Barmer)
-  * Flag manuell/automatisch (aktiv, inaktiv setzen): Änderungen nur an manuell angelegten
-  * Kopieren/Einfügen/Duplizieren
-  * Mehrfachauswahl (um mehrere Einträge auf einmal löschen zu können)
-  * Angelegt durch/wann, geändert durch/wann (ggf. nur für Admins sichtbar, DSGVO)
+  * Suche ohne Beschränkungen in der Anzahl der Einträge (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/27)
+  * Gelöschte Einträge als CSV-Download (--> (?))
+  * Unterschiedliche Rechte: Nur lesen, bearbeiten (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/28)
+  * Webcode/Kurz-URL (Barmer) (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/29)
+  * Flag manuell/automatisch (aktiv, inaktiv setzen): Änderungen nur an manuell angelegten (--> (?))
+  * Kopieren/Einfügen/Duplizieren (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/30)
+  * Mehrfachauswahl (um mehrere Einträge auf einmal löschen zu können) (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/31)
+  * Angelegt durch/wann, geändert durch/wann (ggf. nur für Admins sichtbar, DSGVO) (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/32)
 * Einträge aufräumen 
-  * Ziel-ID ist ungültig/depubliziert/im Papierkorb
-  * Report (LegacyURL-Checker) als Ablage im Dashboard
-  * Letzter Zugriff älter als X
+  * Ziel-ID ist ungültig/depubliziert/im Papierkorb (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/33)
+  * Report (LegacyURL-Checker) als Ablage im Dashboard (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/34)
+  * Letzter Zugriff älter als X (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/35)
 * Repository Listener
-  * Contextfinder berücksichtigen
+  * Contextfinder berücksichtigen (--> (?))
