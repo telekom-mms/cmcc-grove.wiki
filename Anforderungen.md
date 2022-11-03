@@ -41,11 +41,11 @@
     * Weiterleitung auf Suchseite mit vorausgefülltem Suchschlitz auf Basis von altem Titel
     * Webcode/Kurz-URL als weitere URL (Barmer)
 * Studio-Interface 
-  * Suche ohne Beschränkungen in der Anzahl der Einträge (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/27)
-  * Gelöschte Einträge als CSV-Download (--> (?))
+  * Suche ohne Beschränkungen in der Anzahl der Einträge (--> [Ticket #27](https://github.com/T-Systems-MMS/cmcc-grove/issues/27))
+  * Gelöschte Einträge als CSV-Download (--> bereits in R1.0 erledigt)
   * Unterschiedliche Rechte: Nur lesen, bearbeiten (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/28)
   * Webcode/Kurz-URL (Barmer) (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/29)
-  * Flag manuell/automatisch (aktiv, inaktiv setzen): Änderungen nur an manuell angelegten (--> (?))
+  * Flag manuell/automatisch (aktiv, inaktiv setzen): Änderungen nur an manuell angelegten (--> bereits in R1.0 erledigt)
   * Kopieren/Einfügen/Duplizieren (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/30)
   * Mehrfachauswahl (um mehrere Einträge auf einmal löschen zu können) (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/31)
   * Angelegt durch/wann, geändert durch/wann (ggf. nur für Admins sichtbar, DSGVO) (--> https://github.com/T-Systems-MMS/cmcc-grove/issues/32)
